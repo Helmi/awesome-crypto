@@ -63,6 +63,7 @@ An Awesome List About Everything Crypto Currency.
 - [MetaMask](https://metamask.io/): MetaMask is a Chrome Browser Extension to manage an Ether Wallet
 - [Exodus](https://www.exodus.io/): A multi-asset desktop wallet for Windows, Mac and Linux with exchange integration.
 - [Blockchain](https://www.blockchain.com/):  popular online Bitcoin Wallet
+- [IMBA Wallet](https://imbawallet.com/): Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) on web and Telegram Mini App (`@imbawallet_bot`) with instant virtual Visa/Mastercard cards (Apple Pay & Google Pay, 3-D Secure), 150+ country travel eSIMs, and 20,000+ digital gift cards.
 
 ## Cryptocurrencies
 
