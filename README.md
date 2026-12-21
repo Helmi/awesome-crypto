@@ -110,6 +110,7 @@ An Awesome List About Everything Crypto Currency.
 - [CCN](https://www.ccn.com/): Bitcoin, Ethereum, ICO, Blockchain & Cryptocurrency News
 - [Bitcoin Magazine](https://bitcoinmagazine.com/): Bitcoin and Blockchain News, Prices, Charts & Analysis
 - [Bitcoin.com News](https://news.bitcoin.com/)
+- [Moon Catcher Wire](https://www.mooncatcherwire.com/) - Crypto news board that ranks stories from many publishers by AI market-impact score.
 
 ## Statistics
 
