@@ -45,6 +45,7 @@ An Awesome List About Everything Crypto Currency.
 
 - [CryptoCompare](https://www.cryptocompare.com/): Live cryptocurrency prices, trades, volumes, forums, wallets, mining equipment and reviews.
 - [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page):  Wiki with over 1.000 pages of information about Bitcoin and Cryptocurrency.
+- [Solana Phone Trading Guides](https://solana-phone-trading.pages.dev/) - Beginner guides to spotting rug pulls, slippage, reading token charts and fees on Solana.
 
 ## Wallets
 
